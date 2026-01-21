@@ -26,14 +26,14 @@ Especializada en retoque fotográfico de belleza y moda, identidad
 de marca y diseño creativo con Photoshop. 8+ años de experiencia, 
 150+ proyectos completados y 50+ clientes satisfechos."
 
-URL del Sitio Web: https://krysfotografia.com/
+URL del Sitio Web: https://krysphoto.netlify.app/
 ```
 
 #### B. Información de Contacto
 ```
 Teléfono: +34 XXX XXX XXX  (reemplazar con tu número)
 Email: contacto@krysfotografia.com
-Sitio Web: https://krysfotografia.com/
+Sitio Web: https://krysphoto.netlify.app/
 ```
 
 #### C. Ubicación
@@ -427,7 +427,7 @@ Me encantaría hablar sobre cómo podemos trabajar juntos.
 Saludos,
 Krys
 📱 +34 XXX XXX XXX
-🌐 https://krysfotografia.com/
+🌐 https://krysphoto.netlify.app/
 ```
 
 ### Mensaje para Google Business Reviews
@@ -455,16 +455,16 @@ Usar en anuncios y posts sociales para medir eficacia local:
 
 ```
 Google Ads Barcelona: 
-https://krysfotografia.com/?utm_source=google&utm_medium=cpc&utm_campaign=barcelona
+https://krysphoto.netlify.app/?utm_source=google&utm_medium=cpc&utm_campaign=barcelona
 
 Facebook Barcelona: 
-https://krysfotografia.com/?utm_source=facebook&utm_medium=social&utm_campaign=barcelona_retoque
+https://krysphoto.netlify.app/?utm_source=facebook&utm_medium=social&utm_campaign=barcelona_retoque
 
 Instagram Barcelona: 
-https://krysfotografia.com/?utm_source=instagram&utm_medium=social&utm_campaign=barcelona_diseño
+https://krysphoto.netlify.app/?utm_source=instagram&utm_medium=social&utm_campaign=barcelona_diseño
 
 Referral Local: 
-https://krysfotografia.com/?utm_source=referral&utm_medium=local&utm_campaign=barcelona
+https://krysphoto.netlify.app/?utm_source=referral&utm_medium=local&utm_campaign=barcelona
 ```
 
 ---

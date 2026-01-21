@@ -22,7 +22,7 @@
 
 ```
 Buscar y reemplazar:
-□ "https://krysfotografia.com/" → tu dominio real
+☐ "https://krysphoto.netlify.app/" → tu dominio real
 □ "+34 XXX XXX XXX" → tu teléfono
 □ "Krys" → tu nombre real
 □ "Barcelona" → tu ciudad (si aplica)

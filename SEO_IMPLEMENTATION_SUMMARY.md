@@ -13,7 +13,7 @@
 - ✅ **Theme Color:** #E60099 (color primary)
 - ✅ **Open Graph:** 5 meta tags para redes sociales
 - ✅ **Twitter Card:** Completa para X (antes Twitter)
-- ✅ **Canonical URL:** https://krysfotografia.com/
+- ✅ **Canonical URL:** https://krysphoto.netlify.app/
 - ✅ **Schema.org Structured Data:**
   - LocalBusiness
   - BreadcrumbList
@@ -194,7 +194,7 @@
 ### 🔴 ANTES DE IR A PRODUCCIÓN:
 
 1. **Actualizar Dominio**
-   - [ ] Reemplazar `https://krysfotografia.com/` por tu dominio real
+   - [ ] Reemplazar `https://krysphoto.netlify.app/` por tu dominio real
    - [ ] Ubicaciones: `index.html`, `sitemap.xml`, `robots.txt`, JSON-LD
 
 2. **Crear Imágenes Social Media**

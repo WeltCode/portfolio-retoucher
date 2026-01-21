@@ -60,7 +60,7 @@
 ```
 
 ### 2. **URL Structure**
-Cambiar `https://krysfotografia.com/` por tu dominio real en:
+Cambiar `https://krysphoto.netlify.app/` por tu dominio real en:
 - [ ] index.html (todos los og: y canonical)
 - [ ] public/sitemap.xml
 - [ ] public/robots.txt
@@ -133,7 +133,7 @@ Cambiar `https://krysfotografia.com/` por tu dominio real en:
   "@context": "https://schema.org/",
   "@type": "ImageObject",
   "name": "Retoque fotográfico belleza",
-  "url": "https://krysfotografia.com/portfolio/image.jpg",
+  "url": "https://krysphoto.netlify.app/portfolio/image.jpg",
   "creator": {
     "@type": "Person",
     "name": "Krys"
@@ -173,7 +173,7 @@ Cambiar `https://krysfotografia.com/` por tu dominio real en:
 
 ## 🚀 PRÓXIMOS PASOS INMEDIATOS
 
-1. Reemplazar `https://krysfotografia.com/` con tu dominio real
+1. Reemplazar `https://krysphoto.netlify.app/` con tu dominio real
 2. Crear og-image.jpg (1200x630px)
 3. Actualizar número de teléfono en JSON-LD
 4. Crear Google Business Profile
@@ -222,7 +222,7 @@ Cambiar `https://krysfotografia.com/` por tu dominio real en:
 ## 📞 CONTACTO & INFORMACIÓN IMPORTANTE
 
 Reemplazar en todos los archivos:
-- [ ] krysfotografia.com → Tu dominio
+- [ ] krysphoto.netlify.app → Tu dominio
 - [ ] +34 XXX XXX XXX → Tu teléfono
 - [ ] Barcelona → Tu localización
 - [ ] Krys → Tu nombre

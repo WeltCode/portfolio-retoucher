@@ -14,7 +14,7 @@ User-agent: Bingbot
 Allow: /
 
 # Sitemap
-Sitemap: https://krysfotografia.com/sitemap.xml
+Sitemap: https://krysphoto.netlify.app/sitemap.xml
 
 # Crawl delay
 Crawl-delay: 0
